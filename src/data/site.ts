@@ -29,8 +29,8 @@ export const experience: Entry[] = [
 export const education: Entry[] = [
   { org: 'University of Michigan', role: 'M.S. Computer Science and Engineering', when: '2025–27' },
   {
-    org: 'University of South Carolina',
-    role: 'B.S. Computer Science (minor in Data Science) and B.S. Mathematics, summa cum laude',
+    org: 'University of South Carolina Honors College',
+    role: 'B.S. Computer Science (minor in Data Science) and B.S. Mathematics, Graduation with Leadership Distinction, Summa Cum Laude',
     when: '2021–25',
   },
 ];
