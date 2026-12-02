@@ -9,7 +9,7 @@ export const site = {
     { label: 'linkedin', href: 'https://www.linkedin.com/in/vnagpal123456' },
     {
       label: 'resume',
-      href: 'https://drive.google.com/file/d/1WtFj_CEt1--SLbnjII_fv6UFQYga6V-u/view?usp=sharing',
+      href: 'https://drive.google.com/file/d/10O82Xy8w8O3CSyaFVvWBzwtrrRWrTnys/view?usp=sharing',
     },
   ],
 };
